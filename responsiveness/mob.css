@@ -1,0 +1,210 @@
+@media only screen and (max-width: 650px) {
+
+    body {
+        gap: 0;
+    }
+
+
+
+    .hamburger {
+        display: flex;
+        width: 40px;
+        height: 40px;
+        background-color: rgba(255, 255, 255, .2);
+        position: relative;
+        border: 1px solid white;
+        box-shadow: 0 0 25px rgba(255, 255, 255, .4);
+        flex-direction: column;
+        justify-content: space-around;
+        align-items: center;
+        border-radius: 10px;
+        padding: 5px;
+
+    }
+
+    nav ul {
+        display: none;
+
+    }
+
+    nav {
+        justify-content: space-between;
+        margin: 0 20px;
+    }
+
+    .hamburger span {
+        display: block;
+        width: 80%;
+        height: 3px;
+        background-color: white;
+
+    }
+
+    main .wrapper .image-container {
+        width: 350px;
+        height: 400px;
+    }
+
+    main .wrapper {
+        justify-content: center;
+    }
+
+    main .wrapper .text-container {
+        flex: 1;
+        width: 200px;
+        padding: 0;
+        margin: 30px;
+        font-size: 20px;
+    }
+
+    .wrapper .text-container h1 {
+        font-size: 35px
+    }
+
+    .wrapper .text-container h2 {
+        font-size: 20px
+    }
+
+    .FadeIn {
+        animation-name: fade-in;
+        animation-duration: 1s;
+        animation-iteration-count: 1;
+        animation-timing-function: ease;
+    }
+
+
+    .aboutme p{
+        font-size: 1.1rem;
+    }
+
+
+}
+
+
+/* MAIN */
+
+@media only screen and (max-width: 900px) {
+    .wrapper {
+        margin: 0;
+        max-width: 100%;
+
+    }
+}
+
+@media only screen and (max-width: 750px) {
+
+    .wrapper .image-container img {
+        width: 100%;
+        min-width: 300px;
+    }
+
+    .wrapper .image-container {
+        max-width: 400px;
+        width: 50%;
+    }
+
+    .wrapper .text-container {
+        margin-right: 0;
+        padding: 0px;
+    }
+
+    .btn{
+        font-size: 13px;
+    }
+
+    .section-heading {
+    font-size: 50px;
+    text-align: center;
+    margin-bottom: 0;
+}
+
+}
+
+
+
+
+
+
+
+@media only screen and (max-width: 850px) {
+    .project-card {
+        gap: 0.5rem;
+    }
+
+    .project-card .project-description {
+        font-size: 1.2rem;
+    }
+
+    .skills-grid{
+        flex-wrap: wrap;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+
+    .project-card {
+        flex-wrap: wrap;
+    }
+    .paint-imgtoo-tall{
+    height: 500px;
+}
+
+.skills-grid .skill-card{
+    flex-wrap: wrap;
+    font-size: 1rem;
+}
+
+
+}
+
+
+@media only screen and (max-width: 550px) {
+    .project-card img {
+        max-width: 100%;
+        height: auto;
+    }
+
+        .wrapper .image-container img {
+        object-position: -40px;
+    }
+            .wrapper .image-container{
+                margin-right: 25px;
+            }
+
+    .projects-grid{
+        margin: 0;
+    }
+
+    .skill-card{
+        gap: 5px;
+    }
+    .skill-card h3{
+        font-size: 12px;
+    }
+
+    .aboutme{
+        padding: 2rem 1rem;
+    }
+}
+
+
+
+@keyframes fade-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media only screen and (max-width: 810px) {
+
+    
+.skills-grid .skillcards .skill-card {
+
+    flex-direction: row;
+
+}
+}
