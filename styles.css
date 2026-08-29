@@ -39,6 +39,7 @@ nav .pfp img {
     height: 100%;
     border-radius: 50%;
     object-fit: cover;
+    background-position: 200px;
 }
 
 nav ul {
